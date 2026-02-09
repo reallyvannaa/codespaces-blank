@@ -1,0 +1,22 @@
+body{background:#a2cffe}
+
+.jujutsu{ color:white;
+max-width :500px;
+margin:0 auto;
+background:white;
+padding:20px}
+
+h4,h2{color:black}
+
+.kaisen{width: 100%;
+          height:auto;}
+
+h2{font-size:2vw;
+       font-family: "Playwrite CU Guides", cursive;
+    color:#372382;}
+
+h4{font-size:1.4vw;
+font-family: "Bebas Neue", sans-serif;
+color:#B30505;}
+
+button{color:#955b93ff}
