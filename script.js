@@ -34,7 +34,7 @@ mason.style.display="none";
 else if(answer1==="Villains" && answer2==="blue"){
 h2.innerHTML="YOU ARE JOGO"
 img.src = "photos/jogo.jpg";
- body.style.backgroundColor="#955b93ff";
+ body.style.backgroundColor="#FCA2EE";
   mason.style.display="none";
  console.log("color3");
 
